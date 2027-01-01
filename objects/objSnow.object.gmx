@@ -46,7 +46,7 @@ snow_emit = part_emitter_create(snow_sys);
 part_emitter_region(snow_sys, snow_emit, -50, room_width + 200, -20, -10, ps_shape_rectangle, ps_distr_linear);
 
 // Непрерывный поток: 3 партикла на шаг
-part_emitter_stream(snow_sys, snow_emit, snow_part, 3);
+part_emitter_stream(snow_sys, snow_emit, snow_part, 2);
 repeat (room_height) {
     part_system_update(snow_sys);
 }

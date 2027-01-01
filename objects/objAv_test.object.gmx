@@ -610,13 +610,15 @@ if(t&gt;=1460 and t&lt;=1750 and t mod 30==0){
         curvModif*=-1;
 }
 
-if(t==1700){
+if(t==1760){
     with(objAvoidanceBullet){
         tag=""
         instance_fade_out(self,50)
     }
 }
-
+if(t==1805){
+    instance_create_ext(400,304,objtest,0,0,1,"")
+}
 </string>
           </argument>
         </arguments>

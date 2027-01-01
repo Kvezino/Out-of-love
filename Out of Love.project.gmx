@@ -450,7 +450,6 @@
     <scripts name="RNG Control">
       <script>scripts\rng_controller_create.gml</script>
       <script>scripts\random_range_controlled.gml</script>
-      <script>scripts\random_controlled.gml</script>
     </scripts>
     <scripts name="RNG Seeding">
       <script>scripts\scrSeededSeqInit.gml</script>
@@ -466,9 +465,6 @@
     <scripts name="Tutorials">
       <script>scripts\TUTORIAL_BasicAttackGuide.gml</script>
       <script>scripts\TUTORIAL_YourFirstAvoidance.gml</script>
-    </scripts>
-    <scripts name="Attack Templates">
-      <script>scripts\scrImpale.gml</script>
     </scripts>
     <scripts name="Ance">
       <script>scripts\bullet_kill_ance.gml</script>
@@ -684,14 +680,16 @@
     <object>objects\objPracticeMessage</object>
     <objects name="Game">
       <object>objects\objAv</object>
-      <object>objects\objAv_test</object>
       <object>objects\objSnow</object>
-      <object>objects\objAttack3</object>
-      <object>objects\objtest</object>
-      <objects name="Intro_attack4">
-        <object>objects\objAtt4_ctr</object>
-        <object>objects\objAttack4</object>
+      <object>objects\objBooran_windmill</object>
+      <objects name="intro">
+        <objects name="Intro_attack4">
+          <object>objects\objAtt4_ctr</object>
+          <object>objects\objAttack4</object>
+        </objects>
+        <object>objects\objAttack3</object>
       </objects>
+      <object>objects\objTESTER</object>
     </objects>
   </objects>
   <rooms name="rooms">
@@ -717,6 +715,7 @@
     <rooms name="Game">
       <room>rooms\rTest1</room>
       <room>rooms\rTest1_copy</room>
+      <room>rooms\room15</room>
     </rooms>
   </rooms>
   <help>

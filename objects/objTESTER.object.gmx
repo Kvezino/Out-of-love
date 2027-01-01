@@ -25,8 +25,46 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>t=0
-view_scale(0.8,1)</string>
+            <string>num=id+irandom(65356)
+t=0
+mul=1
+dir=0.5
+mullt=1
+for (var i=0;i&lt;1;i++){
+        a=instance_create_ext(self.x,self.y,objAvoidanceBullet,3*mullt,point_direction(self.x,self.y,objPlayer.x,objPlayer.y)+i*(360/8),1,"")
+        a.tag=other.num
+        a.destroyOutside=false
+        a.image_index=8
+
+    }
+    for (var i=0;i&lt;1;i++){
+        a=instance_create_ext(self.x,self.y,objAvoidanceBullet,6*mullt,point_direction(self.x,self.y,objPlayer.x,objPlayer.y)+i*(360/8),1.45,"")
+        a.tag=other.num+1
+        a.destroyOutside=false
+        a.image_index=8
+
+    }
+    for (var i=0;i&lt;1;i++){
+        a=instance_create_ext(self.x,self.y,objAvoidanceBullet,9*mullt,point_direction(self.x,self.y,objPlayer.x,objPlayer.y)+i*(360/8),1.9,"")
+        a.tag=other.num+2
+        a.destroyOutside=false
+        a.image_index=8
+
+    }
+    for (var i=0;i&lt;1;i++){
+        a=instance_create_ext(self.x,self.y,objAvoidanceBullet,12*mullt,point_direction(self.x,self.y,objPlayer.x,objPlayer.y)+i*(360/8),2.35,"")
+        a.tag=other.num+3
+        a.destroyOutside=false
+        a.image_index=8
+
+    }
+    for (var i=0;i&lt;1;i++){
+        a=instance_create_ext(self.x,self.y,objAvoidanceBullet,15*mullt,point_direction(self.x,self.y,objPlayer.x,objPlayer.y)+i*(360/8),2.8,"")
+        a.tag=other.num+4
+        a.destroyOutside=false
+        a.image_index=8
+    }
+</string>
           </argument>
         </arguments>
       </action>
@@ -50,35 +88,13 @@ view_scale(0.8,1)</string>
             <kind>1</kind>
             <string>t++
 
-if(t mod 100=0){
+if(t==1){
     with(objAvoidanceBullet){
-        if(tag=="Attack3"){
-            if(num mod 2 = 0){
-                repeat(6){
-                    a=instance_create(self.x,self.y,objAvoidanceBullet_Dup)
-                    a.image_index=8
-                    a.speed=3
-                    if(self.num&lt;=8){
-                    a.direction=180
-                    }
-                    else{
-                    a.direction=0
-                    }
-                    a.depth=-2
-                    
-                    if(self.num&lt;=8){
-                    a.gravity_direction=random_range(-15,15)
-                    a.gravity=random_range(0.06,0.08)
-                    }
-                    else{
-                    a.gravity_direction=random_range(165,195)
-                    a.gravity=random_range(0.06,0.08)
-                    }
-                }
-            }
-        }
+            instance_change_variable(self,"speed",0,60)
     }
 }
+
+
 </string>
           </argument>
         </arguments>

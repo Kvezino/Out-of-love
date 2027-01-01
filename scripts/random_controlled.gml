@@ -22,7 +22,7 @@
     * 
 */
 
-var x2;x2 = argument[0];
+var x2 = argument[0];
 
 var rngController;rngController = argument[1];
 
